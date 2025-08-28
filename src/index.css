@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: hide scrollbars for horizontal tab scrollers */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Stabilize numeric layout to avoid jitter in tables */
+.tabular-nums { font-variant-numeric: tabular-nums; }
